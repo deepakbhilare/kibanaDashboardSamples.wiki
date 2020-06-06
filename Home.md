@@ -1,22 +1,26 @@
-**This is testing framework**
+# Heading 1
+## Heading 2
+### Heading 3
 
-_This is testing framework_
+**Bold**
 
-~~This is testing framework~~
+_italic_
 
-This is testing framework
+~~strikethrough~~
+
+Normal
+
+- Table
 
 C1|C2|C3|C4
 --|--|--|--
 This|is|testing|framework
 
 
->This is testing **framework**
-
->Made for testing
+>comment
 
 ```
-This is testing framework
+Code section
 ```
 
 ```sh
