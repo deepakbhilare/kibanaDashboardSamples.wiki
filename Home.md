@@ -1,3 +1,11 @@
+- [Hello World](hello)
+- [Foo](foo)
+- [Bar](bar)
+
+---
+
+- [Sidebar](_sidebar)
+
 # Heading 1
 ## Heading 2
 ### Heading 3
