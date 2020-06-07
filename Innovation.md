@@ -52,11 +52,22 @@ His method can be summarised as -
 
 # Summary 
 
-- Innovation happens when an idea is implements to create an impact 
+- Innovation happens when an idea is implemented to create an impact 
 - Anyone can innovate provided the conditions are right 
-- An organisation that practises systematic innovation has disciplined way of generating-selecting-nurturing-implementing idea
-- There are 4 key types of innovation - process-product-customer experience-business model
+- An organisation that practises systematic innovation has disciplined way of generating-selecting-nurturing-and-implementing an idea
+- There are 4 key types of innovation - 
+    - Process
+    - Product
+    - Customer experience
+    - Business model
 - Innovation begins with curiosity 
 - Innovation is an iterative process rather then linear 
-- Managing idea funnel involves pursuing three goals - building and sustaining the idea pipeline, improving idea velocity, improving batting average
-- Successful idea management challenges - overcoming resistance to change, overcoming prediction disability 
+- Managing idea funnel involves pursuing three goals - 
+     - Building and sustaining the idea pipeline
+     - Improving idea velocity
+     - Improving batting average
+- Successful idea management challenges - 
+    - overcoming resistance to change
+    - overcoming prediction disability
+
+_**Note** : It's not an exhaustive list for innovation but an introduction to start thinking from innovation point_
