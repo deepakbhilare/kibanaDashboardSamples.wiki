@@ -24,11 +24,11 @@ An effective innovation process supports visualisation and communication of idea
 
 # Real life examples
 ## HMT
-In 1959, the HMT factory in Bengaluru started an assembly of radial drilling machines mainly out of imported components from Germany. In 1960 when the manufacture was indigenised, the machines started making jerky noises while ascending and descending.
+In 1959, the HMT factory in Bengaluru started an assembly of radial drilling machines mainly out of imported components from Germany. In 1960 when the manufacturing was indigenised, the machines started making jerky noises while ascending and descending.
 
-It is found that the worn-out screw was causing the malfunctioning. A workaround was devised and implemented, which only served to increase the customer complaints. The unit was assigned to expert assemblers yet the defect persisted. In fact, the rate of failure increased and one in five machines started getting stuck. 
+It was found that the worn-out screw was causing the malfunctioning. A workaround was devised and implemented, which only served to increase the customer complaints. The unit was assigned to expert assemblers yet the defect persisted. In fact, the rate of failure increased and one in five machines started getting stuck. 
 
-Eventually, an assembly foreman if the same section sent to Germany to study the problem. After three weeks the foreman returned, confident that he could fix the problem. The confident didn’t lasts long as he realised that the problem persisted even after close monitoring of close monitoring of the assembly process.
+Eventually, an assembly foreman of the same section sent to Germany to study the problem. After three weeks the foreman returned with the confidence that he could fix the problem. The confidence didn’t lasts long as he realised that the problem persisted even after close monitoring of close monitoring of the assembly process.
 
 One day Mr Patil (Manager then and later CEO of HMT) was approached by a foreman saying that he has a solution. Mr Patil allowed him to develop a prototype. That foreman developed a prototype which solved the problem permanently. 
 
