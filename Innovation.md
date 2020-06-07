@@ -1,19 +1,19 @@
-_Innovation_ promise are an effective and efficient way of making the innovation process more systematioc and predictable. different types of triggers can lead to the initiation of such innovation programmes. but you don’t need to wait for that crisis. 
+# Innovation 
+**Innovation** promises an effective and efficient way of making the innovation process more systematic and predictable. Different types of triggers can lead to the initiation of such innovation programmes. but you don’t need to wait for that crisis. 
 
-Through its natural to worry about the quality of ideas the toyota experience shows that a focus on quantity many be more rewarding. quotas incentives managerial involvement and even the vocabulary used to respond to ideas influence the number of ideas generated. 
+Through its natural to worry about the quality of ideas, the **TOYOTA** experience shows that a focus on quantity many be more rewarding. Quotas, incentives, managerial involvement and even the vocabulary used to respond to ideas influence the number of ideas generated.
 
 The three important elements of an innovation programme are the idea management process, the buzz created around the programme and the training and development that goes into the programme.
 
-A well designed idea management process pays attention to the source of ideas, their scope the number of stages and idea will go through then back end technology to be used, the idea selection process and how ideas will be supported and sponsored.
+A well designed idea management process pays attention to the source of ideas, their scope, the number of stages and idea will go through then back end technology to be used, the idea selection process and how ideas will be supported and sponsored.
 
 Through its tempting to emphasize big ideas, the cumulative impact of small ideas can be considerable. Encouraging small ideas helps make the ideation process more broad-based and creates an innovation culture in the organization. 
 
-Ideation is a creative and divergent process. it is more likely to be encouraged to be encouraged by positive rather than negative emotions. A positive buzz will work  better than fear in generating new ideas. 
+Ideation is a creative and divergent process. it is more likely to be **encouraged** by positive rather than negative emotions. A positive buzz will work better than fear in generating new ideas. 
 
 An effective innovation process supports visualisation and communication of ideas and builds community around innovation.
 
-—————
-Things to measure 
+# Things to measure 
 
 The number of ideas in the pipeline in your organization.
 Percentage of employers who gave ideas over the last year.
