@@ -28,34 +28,35 @@ In 1959, the HMT factory in Bengaluru started an assembly of radial drilling mac
 
 It was found that the worn-out screw was causing the malfunctioning. A workaround was devised and implemented, which only served to increase the customer complaints. The unit was assigned to expert assemblers yet the defect persisted. In fact, the rate of failure increased and one in five machines started getting stuck. 
 
-Eventually, an assembly foreman of the same section sent to Germany to study the problem. After three weeks the foreman returned with the confidence that he could fix the problem. The confidence didn’t lasts long as he realised that the problem persisted even after close monitoring of close monitoring of the assembly process.
+Eventually, an assembly foreman of the same section sent to Germany to study the problem. After three weeks the foreman returned with the confidence that he could fix the problem. The confidence didn’t lasts long as he realised that the problem persisted even after close monitoring of the assembly process.
 
 One day Mr Patil (Manager then and later CEO of HMT) was approached by a foreman saying that he has a solution. Mr Patil allowed him to develop a prototype. That foreman developed a prototype which solved the problem permanently. 
 
-Here nothing groundbreaking happened and nothing new was developed but the implementation of new idea was resulted in improvement of product quality. 
+*Here nothing groundbreaking happened and nothing new was developed but the implementation of new idea was resulted in improvement of product quality.*
 
 ## TELCO 
-PK Chakraborty then charge man in the TELCO gave a suggestion to the works manager. In 1957 he suggested a simple mixing fixture for milling bolt heads, nuts, pins etc. Until then the work was carried out on costly dividing heads imported from foreign countries. He also attached a sketch of mixture. A prototype of the machine was made from scrap materials and it ran satisfactory. Operators found it easier to handle because it was lightweight and the chance of any error was minimised. Chakraborty received Rs. 50 from the director-in-charge and a letter from RH Broacha them manager saying “Designing and constructing a milling fixture for the production of hexagonal heads has been greatly appreciated by the management”.
+PK Chakraborty then charge man in the TELCO gave a suggestion to the works manager regarding the bolts manufacturing process. In 1957 he suggested a simple mixing fixture for milling bolt heads, nuts, pins etc. Until then the work was carried out on costly dividing heads imported from foreign countries. He also attached a sketch of mixture. A prototype of the machine was made from scrap materials and it ran satisfactory. Operators found it easier to handle because it was lightweight and the chance of any error was minimised. Chakraborty received Rs. 50 from the director-in-charge and a letter from RH Broacha the then manager saying _“Designing and constructing a milling fixture for the production of hexagonal heads has been greatly appreciated by the management”_.
 
-These examples shown anyone can share ideas even the floor worker can contribute. Tata Steel started a suggestion scheme in 1932 and it was formalised in 1945 as suggestion box.
+These examples shows anyone can share ideas even the floor worker can contribute. Tata Steel started a suggestion scheme in 1932 and it was formalised in 1945 as suggestion box.
 
-Through suggestion box scheme the management invites ideas fro employees on how to improve things in the workplace. On the regular basis say once a month, ideas are evaluated by a committee and some ideas are implemented. A suggestion scheme has an associated incentive scheme where people who submit ideas and/or whose ideas are implemented get rewarded. 
+Through suggestion box scheme the management invites ideas from employees on how to improve things in the workplace on the regular basis say once a month. Ideas are evaluated by a committee and some ideas are implemented. A suggestion scheme has an associated incentive scheme where people who submit ideas and/or whose ideas are implemented get rewarded. 
 
 ## Edison
-**Edison** a legendary innovator has his own way to innovate in which he describes as ‘When I an after a result that I have in mind, I may make hundreds or thousands of experiments out of which there many be one that promises results in the right direction. This I follow to its legitimate conclusion, discarding the others, and usually get what I am after.’
+**Edison** a legendary innovator has his own way to innovate which he describes as _**‘When I am after a result that I have in mind, I may make hundreds or thousands of experiments out of which there many be one that promises results in the right direction. This I follow to its legitimate conclusion, discarding the others, and usually get what I am after.’**_
+
 If building an idea pipeline is the first step in managing an idea funnel then ensuring idea velocity is the second step. Edison and his team performed rapid experiments to eliminate various possibilities and selected the most appropriate idea.
-His method can be summarised - 
+His method can be summarised as -  
 1. To have a great idea, have lot of them 
 2. I have not failed I found 10000 ways that won’t work
 3. As soon as I find something that I am investigating does not lead to practical results, I drop it. 
 
-# Intro summary 
+# Summary 
 
-Innovation happens when an idea is implements to create an impact 
-Anyone can innovate provided the conditions are right 
-An organisation that practises systematic innovation has disciplined way of generating-selecting-nurturing-implementing idea
-There are 4 key types of innovation - process-product-customer experience-business model
-Innovation begins with curiosity 
-Innovation is an iterative process rather then linear 
-Managing idea funnel involves pursuing three goals - building and sustaining the idea pipeline, improving idea velocity, improving batting average
-Successful idea management challenges - overcoming resistance to change, overcoming prediction disability 
+- Innovation happens when an idea is implements to create an impact 
+- Anyone can innovate provided the conditions are right 
+- An organisation that practises systematic innovation has disciplined way of generating-selecting-nurturing-implementing idea
+- There are 4 key types of innovation - process-product-customer experience-business model
+- Innovation begins with curiosity 
+- Innovation is an iterative process rather then linear 
+- Managing idea funnel involves pursuing three goals - building and sustaining the idea pipeline, improving idea velocity, improving batting average
+- Successful idea management challenges - overcoming resistance to change, overcoming prediction disability 
